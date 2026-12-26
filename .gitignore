@@ -1,0 +1,7 @@
+/build/
+/sim/
+/tools/
+*.vvp
+*.vcd
+*.fst
+*.log
